@@ -1127,4 +1127,5 @@ body .bb-pop-head{font-family:var(--font-head)}
 
 
 
-</body></html>
+<script>/* 연습용 사본: 팝업 닫기 */
+document.addEventListener('click',function(e){var b=e.target.closest('.bb-pop-x,.bb-pop-foot button,.bb-pop-backdrop');if(!b)return;if(b.classList.contains('bb-pop-backdrop')&&e.target!==b)return;document.querySelectorAll('.bb-pop-wrap,.bb-pop-backdrop').forEach(function(x){x.style.display='none'});});</script></body></html>
